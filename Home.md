@@ -6,4 +6,4 @@ Tool Trims Mod uses a custom resource system to automatically generate trims, si
 
 - To add compat with a custom trim material, read [[Client Trim Material]]
 - To add trim compat to modded tools, read [[Client Trim Overlay]]
-- To add a custom tool trim, read [[Client Trim Pattern]]
+- To add a custom tool trim pattern, read [[Client Trim Pattern]]
