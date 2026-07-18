@@ -45,3 +45,5 @@ For each use of the `tooltrims:trims` model and supported trim pattern, you must
 - `bobsmod:trims/items/scythe_frost`
 
 Mods/datapacks/resourcepacks separately adding [[client trim materials|Client Trim Material]] and client trim overlays will automatically be compatible with each other and display correctly.
+
+See [the source code](https://github.com/ThePotatoArchivist/ToolTrimsMod/tree/main/src/main/generated/assets/tooltrims/tooltrims/trim_overlay)  for more examples.
