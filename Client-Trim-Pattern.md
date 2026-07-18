@@ -11,6 +11,6 @@ For example, Bob's Mod adds a new trim pattern `bobsmod:chain`.
 }
 ```
 
-Creating a new trim pattern will require providing assets for each tool type, as described in [[Client Trim Overlay]], and creating the normal data resources and tags.
+Creating a new trim pattern will require providing assets for each tool type, as described in [[Client Trim Overlay]], as well as creating the normal data entries and recipes.
 
 See [the source code](https://github.com/ThePotatoArchivist/ToolTrimsMod/tree/main/src/main/generated/assets/tooltrims/tooltrims/trim_pattern)  for more examples.
