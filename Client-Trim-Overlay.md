@@ -1,4 +1,4 @@
-To allow tools to show trims or modify which trim a tool receives, create a client trim overlay at `assets/<namespace>/overlay/trim_material/<path>.json`. At runtime, the item model will be combined with the specified trim model.
+To allow tools to show trims or modify which trim a tool receives, create a client trim overlay at `assets/<namespace>/overlay/trim_material/<path>.json` and its associated textures. At runtime, the item model will be combined with the specified trim model.
 
 For example, Bob's Mod adds a new scythe weapon.
 
@@ -37,7 +37,7 @@ For example, Bob's Mod adds a new scythe weapon.
 }
 ```
 
-For each supported trim pattern, you must include a texture `<base_path>_<pattern.suffix>`. For example, to support the base mod's patterns, this will require the follow textures to be present:
+For each use of the `tooltrims:trims` model and supported trim pattern, you must include a texture `<base_path>_<pattern.suffix>`. For example, to support the base mod's patterns, this will require the follow textures to be present:
 
 - `bobsmod:trims/items/scythe_linear`
 - `bobsmod:trims/items/scythe_tracks`
