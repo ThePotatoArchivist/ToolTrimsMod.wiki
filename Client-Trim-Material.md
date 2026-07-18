@@ -16,4 +16,4 @@ For example, Bob's Mod adds a new trim material `bobsmod:aluminium`.
 
 Mods/datapacks/resourcepacks separately adding client trim materials and [[client trim overlays|Client Trim Overlay]] will automatically be compatible with each other and display correctly.
 
-See the source code for more examples: [materials](https://github.com/ThePotatoArchivist/ToolTrimsMod/tree/main/src/main/generated/assets/minecraft/tooltrims/trim_material)
+See [the source code](https://github.com/ThePotatoArchivist/ToolTrimsMod/tree/main/src/main/generated/assets/minecraft/tooltrims/trim_material) for more examples.
