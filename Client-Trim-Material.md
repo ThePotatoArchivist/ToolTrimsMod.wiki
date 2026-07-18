@@ -13,3 +13,5 @@ For example, Bob's Mod adds a new trim material `bobsmod:aluminium`.
     "suffix": "bobsmod_aluminium"
 }
 ```
+
+Mods/datapacks/resourcepacks separately adding client trim materials and [client trim overlays](Client Trim Overlay) will automatically be compatible with each other and display correctly.
