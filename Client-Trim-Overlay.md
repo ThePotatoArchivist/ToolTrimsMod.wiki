@@ -44,4 +44,4 @@ For each supported trim pattern, you must include a texture `<base_path>_<patter
 - `bobsmod:trims/items/scythe_charge`
 - `bobsmod:trims/items/scythe_frost`
 
-Mods/datapacks/resourcepacks separately adding [client trim materials](Client Trim Material) and client trim overlays will automatically be compatible with each other and display correctly.
+Mods/datapacks/resourcepacks separately adding [[client trim materials|Client Trim Material]] and client trim overlays will automatically be compatible with each other and display correctly.
