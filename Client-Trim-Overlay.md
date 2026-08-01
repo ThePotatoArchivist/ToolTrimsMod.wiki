@@ -1,5 +1,7 @@
 To allow tools to show trims or modify which trim a tool receives, create a client trim overlay at `assets/<namespace>/overlay/trim_material/<path>.json` and its associated textures. At runtime, the item model will be combined with the specified trim model.
 
+Note the item must be included in the `#tooltrims:trimmable_tools` item tag to be able to receive trims. By default it includes all `#minecraft:swords`, `#minecraft:pickaxes`, etc.
+
 For example, Bob's Mod adds a new scythe weapon.
 
 `assets/bobsmod/tooltrims/trim_overlay/scythe.json`
