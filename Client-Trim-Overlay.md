@@ -41,10 +41,10 @@ For example, Bob's Mod adds a new scythe weapon.
 
 For each use of the `tooltrims:trims` model and supported trim pattern, you must include a texture `<base_path>_<pattern.suffix>`. For example, to support the base mod's patterns, this will require the follow textures to be present:
 
-- `assets/bobsmod/textures/trims/items/scythe_linear`
-- `assets/bobsmod/textures/trims/items/scythe_tracks`
-- `assets/bobsmod/textures/trims/items/scythe_charge`
-- `assets/bobsmod/textures/trims/items/scythe_frost`
+- `assets/bobsmod/textures/trims/items/scythe_linear.png`
+- `assets/bobsmod/textures/trims/items/scythe_tracks.png`
+- `assets/bobsmod/textures/trims/items/scythe_charge.png`
+- `assets/bobsmod/textures/trims/items/scythe_frost.png`
 
 Note that tool trims use a [different palette](https://github.com/ThePotatoArchivist/ToolTrimsMod/blob/main/src/main/resources/assets/tooltrims/textures/trims/color_palettes/key.png) from vanilla's, and your trim textures must follow the same palette.
 
