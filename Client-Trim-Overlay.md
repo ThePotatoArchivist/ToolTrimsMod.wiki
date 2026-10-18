@@ -46,7 +46,7 @@ For each use of the `tooltrims:trims` model and supported trim pattern, you must
 - `assets/bobsmod/textures/trims/items/scythe_charge.png`
 - `assets/bobsmod/textures/trims/items/scythe_frost.png`
 
-Note that tool trims use a [different palette](https://github.com/ThePotatoArchivist/ToolTrimsMod/blob/main/src/main/resources/assets/tooltrims/textures/trims/color_palettes/key.png) from vanilla's, and your trim textures must follow the same palette.
+Note that tool trims use a [different palette](https://github.com/ThePotatoArchivist/ToolTrimsMod/blob/main/src/main/resources/assets/tooltrims/textures/color_palettes/trim/key.png) from vanilla's, and your trim textures must follow the same palette.
 
 Mods/datapacks/resourcepacks separately adding [[client trim materials|Client Trim Material]] and client trim overlays will automatically be compatible with each other and display correctly.
 
