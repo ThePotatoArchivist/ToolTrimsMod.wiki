@@ -7,6 +7,9 @@ For example, Bob's Mod adds a new trim material `bobsmod:aluminium`.
 ```jsonc
 {
     // Texture id of the material's color palette.
+    "asset_name": "bobsmod:trim/aluminium",
+
+    // Color palettes are different in 26.2 and below:
     "asset_name": "bobsmod:trims/color_palettes/aluminium",
 
     // A suffix used to generate assets. Should be a valid identifier path and be unique to your material.
